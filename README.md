@@ -22,15 +22,16 @@
 
 ---
 
-### 🛠️ Featured Projects
+## 🚀 Featured Projects
 
 | Project | Description |
 |---|---|
-| 🕌 **[Urdu Document Assistant](https://github.com/ENAYATULLA/Urdu-Document-Assistant)** | Full-stack AI platform for OCR, multilingual document understanding, translation, and intelligent document interaction using FastAPI, Next.js, PostgreSQL, Tesseract OCR, and local LLMs. |
-| 📄 **[AI Resume Analyzer](https://github.com/ENAYATULLA/ai-resume-analyzer)** | AI-powered resume analysis system that evaluates ATS compatibility, identifies missing skills, and generates personalized improvement suggestions using NLP and LLM APIs. |
-| 🧩 **[Mini LLM From Scratch](https://github.com/ENAYATULLA/Mini-LLM-From-Scratch)** | Educational implementation of a Transformer-based language model in PyTorch to understand tokenization, embeddings, positional encoding, self-attention, and text generation. |
-| 💬 **[Socket Chat Application](https://github.com/ENAYATULLA/socket-chat-application)** | Real-time full-stack chat application built using WebSockets for instant communication with a responsive user interface. |
-| ⚔️ **[AI Debate Akhara](https://enayatulla.github.io/AI-Debate-Akhara/)** | Interactive AI-powered debate platform where two AI personalities discuss and debate user-selected topics using prompt engineering and LLM-based conversations. |
+| 🕌 **[Urdu Heritage Translation Using OCR](https://github.com/ENAYATULLA/urdu-heritage-translation-ocr)** ⭐ *Final Year Research Project* | Research project titled **"Reviving Historical Documents for Modern Understanding."** Developed an OCR-based workflow for digitizing historical Urdu manuscripts using image preprocessing, OCR, and Urdu-to-English translation. The repository includes the research paper, project report, presentation, system architecture, workflow, and comprehensive documentation for preserving historical Urdu documents. |
+| 📜 **[Urdu Document Assistant](https://github.com/ENAYATULLA/Urdu-Document-Assistant)** | Local full-stack document processing system built with FastAPI, Next.js, PostgreSQL, Docker, and Tesseract OCR. Supports secure authentication, document upload, OCR-based Urdu text extraction, Urdu-to-English translation, and document management for scanned historical documents. |
+| 📄 **[AI Resume Analyzer](https://github.com/ENAYATULLA/ai-resume-analyzer)** | AI-powered resume analysis tool that evaluates ATS compatibility, extracts resume content, identifies missing skills, and generates personalized improvement suggestions using NLP techniques and LLM APIs. |
+| 🧩 **[Mini LLM From Scratch](https://github.com/ENAYATULLA/Mini-LLM-From-Scratch)** | Educational implementation of a GPT-style Transformer language model in PyTorch covering tokenization, embeddings, positional encoding, self-attention, training, and text generation to understand Large Language Model fundamentals. |
+| 💬 **[Socket Chat Application](https://github.com/ENAYATULLA/socket-chat-application)** | Real-time client-server chat application built using socket programming and WebSockets, enabling instant communication between multiple users through a simple and responsive interface. |
+| ⚔️ **[AI Debate Akhara](https://enayatulla.github.io/AI-Debate-Akhara/)** | Interactive AI-powered debate platform where two AI personalities discuss user-selected topics using prompt engineering and LLM-based conversations within an engaging web interface. |
 
 ---
 
